@@ -1,1 +1,1 @@
-Welcome to the Camera One wiki!
+This will one day be a wonderous wiki of beautifully documented documentation. 

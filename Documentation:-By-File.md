@@ -8,4 +8,4 @@ This page contains a file by file description of each file in order by level in 
 
 ## Camera One .SLDASM, .STL, .3MF
 
-A Solidworks Assembly file, this file shows the camera modeled in a 100% assembled view. Because there will be thousands of eventual configurations this file will not always be the only assembly file in the repository, but until the project reaches v1.0, meaning an assembly that has met all of the original design goals and is ready for manufacturing, I feel that it would be helpful if everyone was working from the same assembly.
+A Solidworks Assembly file, this file shows the camera modeled in a 100% assembled view. Because there will be thousands of eventual configurations this file will not always be the only assembly file in the repository, but until the project reaches v1.0, meaning an assembly that has met all of the initial design goals and is ready for manufacturing, I feel that it would be helpful if everyone was working from the same assembly.

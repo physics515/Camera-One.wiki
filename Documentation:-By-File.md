@@ -1,10 +1,11 @@
 # Contents
 
-This page contains a file by file description of each file in order by level in the repository. Each file description will represent three files, each with the following extensions, *.SLDPRT/*.SLDASM, these are Solidworks part and assembly files and the files in which all of the parts will be modeled (this is where the work gets done),  *.STL, or the STereoLithography format, this is the type of 3D model that GitHub supports and is used mostly for the purpose of tracking changes within the repository,  *.3mf, 3D Manufacturing Format has been included in order to cover all of the bases (It's baked into Windows and hobbyist are more than welcome to provide feedback on this project and even the most non-technical hobbyist can use the Windows 10 3D builder and give us great feedback if they were to print these files(don't print yet, it's way too early!)).
-
-
----
-
+This page contains a file by file description of each file in order by level in the repository. Each file description will represent three files, each with the following extensions, *.SLDPRT/*.SLDASM, these are Solidworks part and assembly files and the files in which all of the parts will be modeled (this is where the work gets done),  *.STL, or the STereoLithography format, this is the type of 3D model that GitHub supports and is used mostly for the purpose of tracking changes within the repository,  *.3mf, 3D Manufacturing Format has been included in order to cover all of the bases (It's baked into Windows and hobbyist are more than welcome to provide feedback on this project and even the most non-technical hobbyist can use the Windows 10 3D builder and give us great feedback if they were to print these files(don't print yet, it's way too early!)).  
+  
+  
+---  
+  
+  
 
 # /Camera-One/Camera One/
 

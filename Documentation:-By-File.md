@@ -66,8 +66,8 @@ A reference to learn more about this particular design:
 <br>
 ---
 <br>
-# /Camera-One/Camera One/Module/Bottom Module/
-
+# /Camera-One/Camera One/Module/
+### /Bottom Module/ : /Left Hand Module/ : /Rear Module/ : /Right Hand Module/ : /Top Module/
 Camera One is designed so that the top right-hand corner is twice as round as all other corners this adds not only a beautiful aesthetic but also solves some trivial issues, for instance this allows you to orientate the camera quickly if there are no other signals in sight or currently mounted on the Base, also since only one of the corners are rounded the Top, Bottom, Left-Hand and Right-Hand Modules can only be inserted in there respective places due to size constraints, though they can be oriented different ways within those locations. This also gives a visual que for the orientation of the Rear Module.
 
 ## Bottom Module .SLDPRT, .STL, .3MF

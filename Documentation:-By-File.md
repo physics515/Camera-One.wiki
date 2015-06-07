@@ -37,6 +37,9 @@ A part file, imported from McMaster Carr, a type 316 stainless steel cup point s
 ## M42Mount-Packard .SLDASM, .STL, .3MF
 
 A Solidworks Assembly file, this file contains a lens module assembly. This lens module is fitted with a standard M42 lens mounting system with manual focus support only, a simple shutter design based on the 2 leaf Packard design and a pneumatic firing system with Bulb and/or Time mode(s). This module falls in line with v1.0 spec and should be completed before any other lens module design is attempted.
+
+A reference to learn more about this particular design:
+[Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
 <br>
 ---
 <br>
@@ -44,3 +47,13 @@ A Solidworks Assembly file, this file contains a lens module assembly. This lens
 
 ## Leaf .SLDPRT, .STL, .3MF
 
+A Solidworks part file, the "leaf" or "blade" of the shutter is the moving part the blocks the light from entering the camera when the shutter is in the closed position.
+
+A reference to learn more about this particular design:
+[Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
+<br>
+---
+<br>
+# /Camera-One/Camera One/Lens and Shutters/Packard Shutter/Components/
+
+## M42Mount-Packard-Part .SLDPRT, .STL, .3MF

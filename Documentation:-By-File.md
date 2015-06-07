@@ -20,7 +20,7 @@ A part file, this is the internal skeleton of the camera, it allows for mounting
 <br>
 ---
 <br>
-# /Camera-One/Camera One/Hardware
+# /Camera-One/Camera One/Hardware/
 
 ## CaptivePinM4x1 .SLDPRT, .STL, .3MF
 
@@ -37,3 +37,10 @@ A part file, imported from McMaster Carr, a type 316 stainless steel cup point s
 ## M42Mount-Packard .SLDASM, .STL, .3MF
 
 A Solidworks Assembly file, this file contains a lens module assembly. This lens module is fitted with a standard M42 lens mounting system with manual focus support only, a simple shutter design based on the 2 leaf Packard design and a pneumatic firing system with Bulb and/or Time mode(s). This module falls in line with v1.0 spec and should be completed before any other lens module design is attempted.
+<br>
+---
+<br>
+# /Camera-One/Camera One/Lens and Shutters/Packard Shutter/Components/
+
+## Leaf .SLDPRT, .STL, .3MF
+

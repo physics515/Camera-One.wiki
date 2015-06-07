@@ -26,6 +26,8 @@ A part file, this is the internal skeleton of the camera, it allows for mounting
 
 A part file, imported from McMaster Carr, a standard captive pin. Diameter M1, overall length 4mm, Pem® Part Number MPP-1MM-4, Additional Specifications Miniature Metric.
 
+<br>
+
 ## ModuleMountingScrew .SLDPRT, .STL, .3MF
 
 A part file, imported from McMaster Carr, a type 316 stainless steel cup point set screw. Point Style Cup, Material Type 316 Stainless Steel, Thread Size M8, Pitch 1.25 mm, Length 8 mm, Drive Style Hex Socket, Hex Size 4mm, RoHS Compliant, Part # 92029A301.
@@ -51,9 +53,7 @@ A Solidworks part file, the "leaf" or "blade" of the shutter is the moving part 
 
 A reference to learn more about this particular design:
 [Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
+
 <br>
----
-<br>
-# /Camera-One/Camera One/Lens and Shutters/Packard Shutter/Components/
 
 ## M42Mount-Packard-Part .SLDPRT, .STL, .3MF

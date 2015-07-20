@@ -5,22 +5,22 @@ This page contains a file by file description of each file in order by level in 
 ---
 
 # /Camera-One/Camera One/
-
+<br>
 ## Camera One .SLDASM, .STL, .3MF
 
 A Solidworks Assembly file, this file shows the camera modeled in a 100% assembled view. Because there will be thousands of eventual configurations this file will not always be the only assembly file in the repository, but until the project reaches v1.0, meaning an assembly that has met all of the initial design goals and is ready for manufacturing, I feel that it would be helpful if everyone was working from the same assembly.
-<br><br>
+<br>
 <p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/Body-Plastic-HQ.jpg" width=100%></p>
 <br>
 ---
-<br>
-<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/Chasis-Plastic-HQ.jpg" width=100%></p>
 <br>
 # /Camera-One/Camera One/Base/
 
 ## Base .SLDPRT, .STL, .3MF
 
 A part file, this is the internal skeleton of the camera, it allows for mounting and communication passage between modules. Communication can come in many forms, such as electrical wiring, pneumatic tubing, mechanical gearing, etc. Please keep this in mind when editing this model.
+<br>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/Chasis-Plastic-HQ.jpg" width=100%></p>
 <br>
 ---
 <br>
@@ -30,6 +30,8 @@ A part file, this is the internal skeleton of the camera, it allows for mounting
 
 A part file, imported from McMaster Carr, a standard captive pin. Diameter M1, overall length 4mm, Pem® Part Number MPP-1MM-4, Additional Specifications Miniature Metric.
 
+<br>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/Hardware-PackardShutterPin-Stainless-HQ.jpg" width=100%></p>
 <br>
 
 ## ModuleMountingScrew .SLDPRT, .STL, .3MF

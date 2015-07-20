@@ -1,1 +1,1 @@
-<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Creative515-Logo-Round.png" width=75px></p>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Logos/Creative515-Logo-Round.png" width=75px></p>

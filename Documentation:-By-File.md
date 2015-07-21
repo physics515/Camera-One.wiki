@@ -38,6 +38,9 @@ A part file, imported from McMaster Carr, a standard captive pin. Diameter M1, o
 
 A part file, imported from McMaster Carr, a type 316 stainless steel cup point set screw. Point Style Cup, Material Type 316 Stainless Steel, Thread Size M8, Pitch 1.25 mm, Length 8 mm, Drive Style Hex Socket, Hex Size 4mm, RoHS Compliant, Part # 92029A301.
 <br>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/Hardware-MountingScrew-Stainless-HQ.jpg" width=100%></p>
+<br>
+
 ---
 <br>
 # /Camera-One/Camera One/Lens and Shutters/Packard Shutter/

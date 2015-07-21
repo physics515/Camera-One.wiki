@@ -66,6 +66,7 @@ A reference to learn more about this particular design:
 [Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
 
 <br>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/ShutterLeaf-CarbonFiber.jpg" width=100%></p>
 
 ## M42Mount-Packard-Part .SLDPRT, .STL, .3MF
 

@@ -52,6 +52,8 @@ A Solidworks Assembly file, this file contains a lens module assembly. This lens
 A reference to learn more about this particular design:
 [Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
 <br>
+<p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/LensMount-Packard-HQ.jpg" width=100%></p>
+<br>
 ---
 <br>
 # /Camera-One/Camera One/Lens and Shutters/Packard Shutter/Components/

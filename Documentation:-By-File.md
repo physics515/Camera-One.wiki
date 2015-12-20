@@ -25,7 +25,25 @@ A part file, this is the internal skeleton of the camera, it allows for mounting
 ---
 <br>
 # /Camera-One/Camera One/Hardware/
+<br>
+## ./Hardware/LensMountingScrew .SLDPRT, .STL
 
+<b>McMaster Carr Part#:</b> 92552A459<br><br>
+<b>Thread</b><br>
+<b>Size:</b> M6<br>
+<b>Pitch:</b> 1.0 mm<br>
+<b>Length:</b> 20 mm<br>
+<b>Head Style:</b> Knurled<br>
+<b>Head Profile:</b> Low<br><br>
+<b>Head</b><br>
+<b>Diameter:</b> 24 mm<br>
+<b>Height:</b> 5.0 mm<br>
+<b>Material:</b> Steel<br>
+<b>Finish:</b> Black-Oxide<br>
+<b>Drive Style:</b> Unslotted<br>
+<b>RoHS:</b> Compliant<br>
+
+<br>
 ## CaptivePinM4x1 .SLDPRT, .STL, .3MF
 
 A part file, imported from McMaster Carr, a standard captive pin. Diameter M1, overall length 4mm, Pem® Part Number MPP-1MM-4, Additional Specifications Miniature Metric.

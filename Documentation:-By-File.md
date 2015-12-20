@@ -26,6 +26,18 @@ A part file, this is the internal skeleton of the camera, it allows for mounting
 <br>
 # /Camera-One/Camera One/Hardware/
 <br>
+## ./Hardware/ChassisStandoff .SLDPRT, .STL
+
+<b>NROUND6SS</b> - Standoff Round Coupler Stainless from www.belmetric.com<br>
+M6, M6x1, M6x1.00 Metric Round Inner Thread Rod Coupling nut
+
+Length: 20mm length
+Outer Diameter: 10mm 
+A2 Stainless Steel
+
+Also known as round stud connector
+
+<br>
 ## ./Hardware/LensMountingScrew .SLDPRT, .STL
 
 <b>McMaster Carr Part#:</b> 92552A459<br><br>

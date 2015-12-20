@@ -76,6 +76,25 @@ A reference to learn more about this particular design:
 [Photographic Shutter US 549681 A](https://www.google.com/patents/US549681?dq=packard+shutter&hl=en&sa=X&ei=mch0Vc6JNciDsAX3iIDwAg&ved=0CB0Q6AEwAA)
 [M42 Mount - Wikipedia](http://en.wikipedia.org/wiki/M42_lens_mount)
 <br>
+
+## ./Hardware/Lens Insert Thumb Screw .SLDPRT, .STL
+
+<b>McMaster Carr Part#:</b> 92552A414<br><br>
+<b>Thread</b><br>
+<b>Size:</b> M3<br>
+<b>Pitch:</b> 0.5 mm<br>
+<b>Length:</b> 10 mm<br>
+<b>Head Style:</b> Knurled<br>
+<b>Head Profile:</b> Low<br><br>
+<b>Head</b><br>
+<b>Diameter:</b> 12 mm<br>
+<b>Height:</b> 2.5 mm<br>
+<b>Material:</b> Steel<br>
+<b>Finish:</b> Black-Oxide<br>
+<b>Drive Style:</b> Unslotted<br>
+<b>RoHS:</b> Compliant<br>
+
+<br>
 <p align="center"><img src="https://github.com/Creative515/Camera-One/blob/master/Branding/Renders/PackardShutter-ChromePlatedSteel.jpg" width=100%></p>
 <br>
 ---
